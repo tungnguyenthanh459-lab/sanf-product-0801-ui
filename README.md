@@ -58,9 +58,9 @@ Thứ tự từ trên xuống:
 - CSS tham khảo: khối `#sf-cta`, `<style id="sf-zalo-compact">`.
 
 ### 6. Popup "Yêu cầu xem mẫu"
-- Bấm nút Yêu cầu xem mẫu → mở popup `#sf-modal`: tên sản phẩm, 3 chip nhu cầu (Báo giá / Xem mẫu / Tư vấn, chọn 1), ô số điện thoại, nút **Gửi yêu cầu**, dòng chính sách bảo mật. Đóng bằng nút ×, bấm ra ngoài hoặc phím Esc.
-- Tên sản phẩm trong popup lấy theo sản phẩm đang xem.
-- Form gửi về đâu (email / CRM / Contact Form 7…) Dev thống nhất với SanF. Bản mẫu chưa gửi dữ liệu thật.
+- Bấm nút Yêu cầu xem mẫu → mở **đúng popup đang chạy trên web** (Popup Maker `pum-23127`, form Contact Form 7 `23117`, ví dụ trang /san-pham/san-nhua-hem-khoa-sf-1856/). Dev **gắn nút mới vào popup cũ**, không dựng popup mới, giữ nguyên nơi nhận form.
+- Popup trong bản mẫu (`#sf-modal`) chỉ mô phỏng lại popup live để khách duyệt: thanh tiêu đề đen "Yêu cầu xem mẫu [tên sản phẩm]", bên trái ảnh + tên + giá + số lượng, bên phải form Anh/Chị, họ tên, số điện thoại, email, địa chỉ, ghi chú, Tổng và nút **Yêu cầu tư vấn**.
+- Trên thanh dính điện thoại, nút gọi lại cũng mở popup này.
 
 ### 7. Section "Thông tin liên hệ" (dùng chung mọi trang sản phẩm)
 - 2 thẻ địa chỉ Hà Nội / TP.HCM, mỗi thẻ có link "Xem bản đồ".
@@ -81,7 +81,7 @@ Thứ tự từ trên xuống:
 
 ## Còn chờ SanF
 - 3–4 ảnh thật của từng mã cho dải ảnh con.
-- Thời gian gọi lại sau khi khách gửi yêu cầu xem mẫu, và link trang chính sách đổi trả/bảo hành (nếu muốn gắn vào popup).
+- Thời gian gọi lại sau khi khách gửi yêu cầu xem mẫu, và link trang chính sách đổi trả/bảo hành.
 
 ## Thương hiệu
 - Font: Nunito

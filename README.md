@@ -40,12 +40,13 @@ Kiểm tra trên máy tính (1920 / 1440 / 1366 / 1024px) và điện thoại (3
 ### 4. Trạng thái giảm giá (xem `giam-gia.html`)
 Chỉ hiện khi sản phẩm có **giá khuyến mãi** (sale price) trong WooCommerce:
 - Cạnh giá bán: nhãn đỏ `-17%` = làm tròn `(giá gốc − giá bán) / giá gốc`.
-- Dưới giá: ô nền hồng nhạt `#fff5f4`, viền `#fbd9d6`, gồm:
-  - `Giá gốc` + giá gốc gạch ngang (chữ xám `#8a8f98`, gạch màu đỏ)
-  - nhãn đỏ đặc `Tiết kiệm 50.000đ/m²` = giá gốc − giá bán, có đơn vị tính của sản phẩm.
+- Dưới giá: ô nền xanh nhạt `#f1faf7`, viền `#cdeee3`, gồm:
+  - `Giá gốc` + giá gốc gạch ngang (chữ và gạch xám `#8a8f98`)
+  - nhãn xanh SanF đặc `#03a77e` chữ trắng `Tiết kiệm 50.000đ/m²` = giá gốc − giá bán, có đơn vị tính của sản phẩm.
+- Chỉ giá bán và nhãn -17% màu đỏ. Phần tiết kiệm dùng xanh để mang nghĩa "được lợi", tránh cả cụm đỏ trông như cảnh báo.
 - Điện thoại: chip "Còn hàng" vẫn cùng hàng giá. Dưới 375px giá thu từ 24px xuống 21px để vừa 1 hàng.
 - **Số 290.000 / -17% / 50.000 trong bản mẫu là số giả để minh họa**, phải lấy từ dữ liệu sản phẩm thật.
-- CSS tham khảo: `<style id="sf-sale-impact">`, `<style id="sf-sale-box">` trong `giam-gia.html`.
+- CSS tham khảo: `<style id="sf-sale-impact">`, `<style id="sf-sale-box">`, `<style id="sf-sale-green">` trong `giam-gia.html`.
 
 ### 5. Khối mua hàng (cột phải, dưới bảng thông số)
 Thứ tự từ trên xuống:
